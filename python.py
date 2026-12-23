@@ -1314,3 +1314,157 @@
 #     shape.area()
 
 
+
+
+
+
+
+
+
+# class phone:
+#     def __init__(self, model):
+#         self.module = model
+#         self.is_on = False
+#     def turn_on (self):
+#         self.is_on = True
+#         print(f"{self.module} күйгүзүлдү")
+#     def turn_off (self):
+#         print(f" {self.module} өчүрүлдү")
+#     def show_status(self):
+#         status = "күйүк" if self.is_on else "өчүк"
+#         print(f"{self.module}, абалын: {status}")
+
+# phone = phone("iphone")
+# phone.turn_on()
+# phone.show_status()
+# phone.turn_off()
+# phone.show_status()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# class phone:
+#     def __init__(self, model):
+#         self.module = model
+#         self.is_on = False
+#     def turn_on (self):
+#         self.is_on = True
+#         print(f"{self.module} күйгүзүлдү")
+#     def turn_off (self):
+#         print(f" {self.module} өчүрүлдү")
+#     def show_status(self):
+#         status = "күйүк" if self.is_on else "өчүк"
+#         print(f"{self.module}, абалын: {status}")
+
+# phone = phone("iphone")
+# phone.turn_on()
+# phone.show_status()
+# phone.turn_off()
+# phone.show_status()
+
+
+
+
+
+
+# class phone:
+#     def __init__(self, model):
+#         self.module = model
+#         self.is_on = False
+#     def turn_on (self):
+#         self.is_on = True
+#         print(f"{self.module} күйгүзүлдү")
+#     def turn_off (self):
+#         print(f" {self.module} өчүрүлдү")
+#     def show_status(self):
+#         status = "күйүк" if self.is_on else "өчүк"
+#         print(f"{self.module}, абалын: {status}")
+
+# phone = phone("iphone")
+# phone.turn_on()
+# phone.show_status()
+# phone.turn_off()
+# phone.show_status()
+
+
+
+
+# class phone:
+#     def __init__(self, model):
+#         self.module = model
+#         self.is_on = False
+#     def turn_on (self):
+#         self.is_on = True
+#         print(f"{self.module} күйгүзүлдү")
+#     def turn_off (self):
+#         print(f" {self.module} өчүрүлдү")
+#     def show_status(self):
+#         status = "күйүк" if self.is_on else "өчүк"
+#         print(f"{self.module}, абалын: {status}")
+
+# phone = phone("iphone")
+# phone.turn_on()
+# phone.show_status()
+# phone.turn_off()
+# phone.show_status()
+
+
+
+# class phone:
+#     def __init__(self, model):
+#         self.module = model
+#         self.is_on = False
+#     def turn_on (self):
+#         self.is_on = True
+#         print(f"{self.module} күйгүзүлдү")
+#     def turn_off (self):
+#         print(f" {self.module} өчүрүлдү")
+#     def show_status(self):
+#         status = "күйүк" if self.is_on else "өчүк"
+#         print(f"{self.module}, абалын: {status}")
+
+# phone = phone("iphone")
+# phone.turn_on()
+# phone.show_status()
+# phone.turn_off()
+# phone.show_status()
+
+
+
+
+
+# class phone:
+#     def __init__(self, model):
+#         self.module = model
+#         self.is_on = False
+#     def turn_on (self):
+#         self.is_on = True
+#         print(f"{self.module} күйгүзүлдү")
+#     def turn_off (self):
+#         print(f" {self.module} өчүрүлдү")
+#     def show_status(self):
+#         status = "күйүк" if self.is_on else "өчүк"
+#         print(f"{self.module}, абалын: {status}")
+
+# phone = phone("iphone")
+# phone.turn_on()
+# phone.show_status()
+# phone.turn_off()
+# phone.show_status
