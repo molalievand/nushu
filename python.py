@@ -1468,3 +1468,27 @@
 # phone.show_status()
 # phone.turn_off()
 # phone.show_status
+
+
+
+
+class Chicken:
+    eggs = 0
+
+    def sound(self):
+        print("Ку-ка-ре-ку / Кыт-кыт!")
+
+    def lay_egg(self):
+        self.eggs = self.eggs + 1
+        print("Жумуртка:", self.eggs)
+
+
+ch = Chicken()
+
+ch.sound()
+ch.lay_egg()
+ch.lay_egg()
+
+
+
+
