@@ -117,56 +117,56 @@
 # turtle.done()
 
 
-import turtle
+# import turtle
 
-t = turtle.Turtle()
-screen = turtle.Screen()
-screen.bgcolor("black")
-t.speed(0)
+# t = turtle.Turtle()
+# screen = turtle.Screen()
+# screen.bgcolor("black")
+# t.speed(0)
 
-def triangle(points, color):
-    t.fillcolor(color)
-    t.penup()
-    t.goto(points[0])
-    t.pendown()
+# def triangle(points, color):
+#     t.fillcolor(color)
+#     t.penup()
+#     t.goto(points[0])
+#     t.pendown()
 
-    t.begin_fill()
-    for point in points[1:]:
-        t.goto(point)
-    t.goto(points[0])
-    t.end_fill()
+#     t.begin_fill()
+#     for point in points[1:]:
+#         t.goto(point)
+#     t.goto(points[0])
+#     t.end_fill()
 
-def sierpinski(points, level):
-    colors = ["red", "cyan", "yellow", "pink"]
+# def sierpinski(points, level):
+#     colors = ["red", "cyan", "yellow", "pink"]
 
-    if level == 0:
-        triangle(points, colors[level])
-    else:
-        mid = [
-            ((points[0][0] + points[1][0]) / 2,
-             (points[0][1] + points[1][1]) / 2),
+#     if level == 0:
+#         triangle(points, colors[level])
+#     else:
+#         mid = [
+#             ((points[0][0] + points[1][0]) / 2,
+#              (points[0][1] + points[1][1]) / 2),
 
-            ((points[1][0] + points[2][0]) / 2,
-             (points[1][1] + points[2][1]) / 2),
+#             ((points[1][0] + points[2][0]) / 2,
+#              (points[1][1] + points[2][1]) / 2),
 
-            ((points[2][0] + points[0][0]) / 2,
-             (points[2][1] + points[0][1]) / 2)
-        ]
+#             ((points[2][0] + points[0][0]) / 2,
+#              (points[2][1] + points[0][1]) / 2)
+#         ]
 
-        sierpinski(
-            [points[0], mid[0], mid[2]], level - 1
-        )
-        sierpinski(
-            [points[1], mid[1], mid[0]], level - 1
-        )
-        sierpinski(
-            [points[2], mid[2], mid[1]], level - 1
-        )
+#         sierpinski(
+#             [points[0], mid[0], mid[2]], level - 1
+#         )
+#         sierpinski(
+#             [points[1], mid[1], mid[0]], level - 1
+#         )
+#         sierpinski(
+#             [points[2], mid[2], mid[1]], level - 1
+#         )
 
-points = [(-250, -200), (250, -200), (0, 230)]
+# points = [(-250, -200), (250, -200), (0, 230)]
 
-sierpinski(points, 5)
-turtle.done()
+# sierpinski(points, 5)
+# turtle.done()
 
 
 # import turtle
